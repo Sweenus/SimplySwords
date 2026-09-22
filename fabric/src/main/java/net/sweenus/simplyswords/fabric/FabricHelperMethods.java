@@ -90,15 +90,15 @@ public class FabricHelperMethods {
                     .orElse(new Identifier("spell_power", "arcane"));
             return new SpellSchoolDisplay(fallback, Text.literal(fallback.toString()));
         }
-        Text name = school.attribute == null
+        Text name = school.getAttributeEntry() == null
                 ? Text.literal(school.id.toString())
-                : Text.translatable(school.attribute.getTranslationKey());
+                : Text.translatable(school.getAttributeEntry().value().getTranslationKey());
         return new SpellSchoolDisplay(school.id, name);
     }
 
     public static EntityAttribute spellPowerAttribute(Identifier scalingId) {
         SpellSchool school = resolveSchool(scalingId);
-        return school == null ? null : school.attribute;
+        return school == null || school.getAttributeEntry() == null ? null : school.getAttributeEntry().value();
     }
 
     private static SpellSchool resolveSchool(Identifier scalingProfileId) {
