@@ -1209,7 +1209,7 @@
   "simplyswords.compatibility.spellScalingDiminishingReturnsStrength.desc": "Compression strength for spell-scaled ability damage above the diminishing returns start. Set to 0 to disable.",
   "simplyswords.compatibility.spellPowerApi": "Spell Power API",
   "simplyswords.compatibility.spellPowerApi.desc": "Spell Power API weapon attributes and damage scaling.",
-  "simplyswords.compatibility.spellPowerApi.condition": "Requires Spell Power Attributes 0.10.0 or newer",
+  "simplyswords.compatibility.spellPowerApi.condition": "Requires Spell Power Attributes 1.6.0 or newer",
   "simplyswords.compatibility.spellPowerApi.enableWeaponAttributes": "Weapon Spell Power attributes",
   "simplyswords.compatibility.spellPowerApi.enableWeaponAttributes.desc": "Grant spell-aligned unique weapons configurable Spell Power while held.",
   "simplyswords.compatibility.spellPowerApi.scalingMultiplier": "Damage scaling multiplier",
