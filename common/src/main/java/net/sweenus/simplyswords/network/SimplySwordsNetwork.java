@@ -23,6 +23,8 @@ public final class SimplySwordsNetwork {
 
     public static void init() {
         if (Platform.getEnvironment() == Env.SERVER) {
+            NetworkManager.registerS2CPayloadType(CHOMPOLOTL_MOUNT_LAUNCH.getId());
+            NetworkManager.registerS2CPayloadType(SOULSTALKER_LEAP_LAUNCH.getId());
             NetworkManager.registerS2CPayloadType(EmberReservePacket.ID, EmberReservePacket.CODEC);
             NetworkManager.registerS2CPayloadType(PhoenixStandardPacket.ID, PhoenixStandardPacket.CODEC);
             NetworkManager.registerS2CPayloadType(
